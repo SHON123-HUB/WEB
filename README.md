@@ -1,0 +1,2 @@
+# WEB
+Static Website
